@@ -254,21 +254,6 @@ void MainWindow::open_recent_file()
 
 void MainWindow::create_actions()
 {
-    QAction* new_action = new QAction("New", this);
-    new_action->setShortcut(QKeySequence::New);
-    connect(new_action, &QAction::triggered, this, &MainWindow::new_file);
-    addAction(new_action);
-
-    QAction* open_action = new QAction("Open...", this);
-    open_action->setShortcut(QKeySequence::Open);
-    connect(open_action, &QAction::triggered, this, &MainWindow::open_file);
-    addAction(open_action);
-
-    QAction* save_action = new QAction("Save", this);
-    save_action->setShortcut(QKeySequence::Save);
-    connect(save_action, &QAction::triggered, this, &MainWindow::save_file);
-    addAction(save_action);
-
     bold_action = new QAction(QIcon("data/images/bold.svg"), "Bold", this);
     bold_action->setCheckable(true);
     bold_action->setShortcut(QKeySequence::Bold);
