@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FindReplaceDialog</class>
+ <widget class="QDialog" name="FindReplaceDialog">
+  <property name="windowTitle">
+   <string>Find / Replace</string>
+  </property>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
