@@ -6,8 +6,6 @@
 #include <QSyntaxHighlighter>
 
 class SpellCheckerHighlighter : public QSyntaxHighlighter {
-    Q_OBJECT
-
 public:
     SpellCheckerHighlighter(QTextDocument* parent, const SpellChecker* checker);
 

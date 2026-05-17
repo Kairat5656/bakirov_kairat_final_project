@@ -13,15 +13,13 @@ class QMenu;
 class QTextEdit;
 
 class MainWindow : public QMainWindow {
-    Q_OBJECT
-
 public:
     explicit MainWindow(QWidget* parent = nullptr);
 
 protected:
     void closeEvent(QCloseEvent* event) override;
 
-private slots:
+private:
     void new_file();
     void open_file();
     void save_file();
@@ -38,7 +36,6 @@ private slots:
     void reset_zoom();
     void open_recent_file();
 
-private:
     void create_actions();
     void create_menus();
     void create_toolbar();

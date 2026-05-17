@@ -6,8 +6,6 @@
 class QTableWidget;
 
 class WordFrequencyDialog : public QDialog {
-    Q_OBJECT
-
 public:
     explicit WordFrequencyDialog(const QString& text, QWidget* parent = nullptr);
 
