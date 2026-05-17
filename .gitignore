@@ -1,0 +1,8 @@
+build/
+.idea/
+.vscode/
+*.user
+*.autosave
+*.exe
+*.obj
+*.o
